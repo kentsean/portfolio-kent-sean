@@ -68,6 +68,13 @@ const formatStat = (value, element) => {
     const num = value / 10;
     return `${prefix}${Number.isInteger(num) ? num : num.toFixed(1)}%`;
   }
+  if (element.dataset.exact === 'true') {
+    return `${prefix}${value.toLocaleString('en-US')}`;
+  }
+  if (value >= 1000000) {
+    const short = value / 1000000;
+    return `${prefix}${Number.isInteger(short) ? short : short.toFixed(1)}M`;
+  }
   if (value >= 1000) {
     const short = value / 1000;
     return `${prefix}${Number.isInteger(short) ? short : short.toFixed(1)}K`;

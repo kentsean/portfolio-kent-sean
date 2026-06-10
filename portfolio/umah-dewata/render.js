@@ -93,7 +93,7 @@ function renderDashboard(slot) {
       .map(
         stat => `
       <div class="stat">
-        <strong data-count="${stat.count}"${stat.isPercent ? ' data-percent="true"' : ''}>0</strong>
+        <strong data-count="${stat.count}"${stat.isPercent ? ' data-percent="true"' : ''}${stat.exact ? ' data-exact="true"' : ''}>0</strong>
         <span>${stat.label}</span>
         ${stat.delta ? `<small>${stat.delta}</small>` : ''}
       </div>`

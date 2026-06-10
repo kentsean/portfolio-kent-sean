@@ -22,7 +22,7 @@ window.umahDewata = {
     heading: 'Bringing',
     headingAccent: 'Luxury',
     headingEnd: 'To Life Online.',
-    body: 'As the Content Creator for Umah Dewata, I plan, create, and manage engaging content that showcases the beauty of the villa, its facilities, and unforgettable guest experiences.',
+    body: 'As the Content Creator for Umah Dewata, I plan, create, and manage engaging content that helps people find the right kos in Bali, highlights comfortable places to stay, and builds trust through relatable, helpful storytelling.',
     bullets: [
       'Content Planning & Strategy',
       'Photoshoot & Video Direction',
@@ -106,10 +106,10 @@ window.umahDewata = {
   analytics: {
     dateRange: 'Jan 2026 – Present',
     stats: [
-      { count: 809, label: 'Followers' },
-      { count: 728449, label: 'Views', delta: 'Last 30 days' },
-      { count: 2800, label: 'Profile Visits', delta: 'Last 30 days' },
-      { count: 167, label: 'Bio Link Taps', delta: 'Last 30 days' },
+      { count: 1138, label: 'Followers', exact: true },
+      { count: 1300000, label: 'Views', delta: 'Last 30 days' },
+      { count: 4000, label: 'Profile Visits', delta: 'Last 30 days' },
+      { count: 257, label: 'Bio Link Taps', delta: 'Last 30 days' },
     ],
   },
   brand: {

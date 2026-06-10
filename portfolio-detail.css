@@ -1198,7 +1198,42 @@ footer p span { color: var(--lavender); }
   align-items: start;
 }
 
-/* Umah Dewata — featured content preview (3 cards) */
+/* Umah Dewata — highlight content reels carousel */
+.highlight-content-section {
+  overflow: visible;
+}
+
+.highlight-content-section .ai-reels-carousel {
+  margin-inline: calc(50% - 50vw);
+  width: 100vw;
+  max-width: 100vw;
+  padding-inline: max(5vw, calc(50vw - 640px));
+  min-width: 0;
+}
+
+.highlight-content-section .ai-reels-track {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scroll-padding-inline: 8px;
+}
+
+.highlight-content-section .ai-gallery-head h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.05;
+}
+
+.highlight-content-section .ai-gallery-head a {
+  color: var(--lavender-deep);
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* Umah Dewata — featured content preview (legacy grid) */
 .content-preview-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
